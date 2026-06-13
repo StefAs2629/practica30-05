@@ -7,16 +7,20 @@
       "RelativeMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|solutionrelative:frmdirectoriotelefonico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|c:\\users\\iedep\\onedrive\\documentos\\netcore\\contactoplus\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|C:\\Users\\iedep\\OneDrive\\Documentos\\NetCore\\ContactoPlus\\frmdirectoriotelefonico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|solutionrelative:frmdirectoriotelefonico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|c:\\users\\iedep\\onedrive\\documentos\\netcore\\contactoplus\\directorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|solutionrelative:directorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|c:\\users\\iedep\\onedrive\\documentos\\netcore\\contactoplus\\contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|solutionrelative:contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|c:\\users\\iedep\\onedrive\\documentos\\netcore\\contactoplus\\directorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|solutionrelative:directorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,8 +30,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\iedep\\OneDrive\\Documentos\\NetCore\\ContactoPlus\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\iedep\\OneDrive\\Documentos\\NetCore\\ContactoPlus\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-13T23:50:26.306Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -36,14 +53,14 @@
               "RelativeDocumentMoniker": "FrmDirectorioTelefonico.cs",
               "ToolTip": "C:\\Users\\iedep\\OneDrive\\Documentos\\NetCore\\ContactoPlus\\FrmDirectorioTelefonico.cs",
               "RelativeToolTip": "FrmDirectorioTelefonico.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAjwC0AAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwBYAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-06T23:35:56.057Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "FrmDirectorioTelefonico.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\iedep\\OneDrive\\Documentos\\NetCore\\ContactoPlus\\FrmDirectorioTelefonico.cs",
               "RelativeDocumentMoniker": "FrmDirectorioTelefonico.cs",
@@ -55,7 +72,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Directorio.cs",
               "DocumentMoniker": "C:\\Users\\iedep\\OneDrive\\Documentos\\NetCore\\ContactoPlus\\Directorio.cs",
               "RelativeDocumentMoniker": "Directorio.cs",
@@ -74,7 +91,7 @@
               "RelativeDocumentMoniker": "Contacto.cs",
               "ToolTip": "C:\\Users\\iedep\\OneDrive\\Documentos\\NetCore\\ContactoPlus\\Contacto.cs",
               "RelativeToolTip": "Contacto.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAuwCEAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAywCEAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-06T22:26:36.996Z",
               "EditorCaption": ""

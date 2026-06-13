@@ -1,5 +1,7 @@
 ﻿
 
+using System.Drawing.Text;
+
 namespace ContactosPlus
 {
     public partial class FrmDirectorioTelefonico : Form
@@ -14,41 +16,39 @@ namespace ContactosPlus
             LimpiarFormulario();
         }
 
+        List<TextBox> componentes = new List<TextBox>();
+
         private void btnGuardar_Click(object sender, EventArgs e)
         {
-            string nombre=txtNombre.Text.Trim();
-            string apellidos=txtApellidos.Text.Trim();
-
-            if(nombre.Length >0)
-            {
-                error.SetError(txtNombre, "");
-            }
-            else
-            {
-                error.SetError(txtNombre, "Ingresa tu nombre");
-
-            }
-            ///// apellidos//////
-
-            if (apellidos.Length > 0)
-            {
-                error.SetError(txtApellidos, "");
-            }
-            else
-            {
-                error.SetError(txtApellidos, "Ingresa tus apellidos");
-
-            }
-
-            Directorio obj = new Directorio();
-            int id =Convert.ToInt32(txtId.Text);
-
-            obj.add(id,nombre,apellidos);
-            obj.show();
-            MessageBox.Show("Texto");
-
+            foreach (TextBox componente in componentes)
+                validarTextbox(componente, "Campo obligatorio");
+            /*
+            validarTextbox(txtNombre, "Verifica tu nombre");
+            validarTextbox(txtApellidos, "Verifica tus apellidos");
+            validarTextbox(txtTelefono, "Verifica tu telefono");
+            validarTextbox(txtExtension, "Verifica tu extension");
+            validarTextbox(txtCargo, "Verifica tu cargo");
+            validarTextbox(txtEmpresa, "Verifica tu empresa");
+            validarTextbox(txtCorreo, "Verifica tu correo");
+            */
         }
+        /*   Directorio obj = new Directorio();
+           int id =Convert.ToInt32(txtId.Text);
 
+           obj.add(id,nombre,apellidos);
+           obj.show();
+           MessageBox.Show("Texto");
+        */
+        private void validarTextbox(TextBox txtComp, string msgError)
+        {
+            string cuadritos = txtComp.Text.Trim();
+
+            if (cuadritos.Length > 0)
+                error.SetError(txtComp, "");
+
+            else
+                error.SetError(txtComp, msgError);
+        }
         private void btnEditar_Click(object sender, EventArgs e)
         {
             MessageBox.Show(
@@ -58,6 +58,8 @@ namespace ContactosPlus
                 MessageBoxIcon.Information
             );
         }
+
+
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
@@ -109,6 +111,24 @@ namespace ContactosPlus
             chkActivo.Checked = true;
 
             txtNombre.Focus();
+        }
+
+        private void FrmDirectorioTelefonico_Load(object sender, EventArgs e)
+        {
+            componentes.Add(txtNombre);
+            componentes.Add(txtApellidos);
+            componentes.Add(txtTelefono);
+            componentes.Add(txtExtension);
+            componentes.Add(txtCargo);
+            componentes.Add(txtEmpresa);
+            componentes.Add(txtCorreo);
+           
+
+        }
+
+        private void FrmDirectorioTelefonico_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            MessageBox.Show("Noooooo! me mori");
         }
     }
 }
